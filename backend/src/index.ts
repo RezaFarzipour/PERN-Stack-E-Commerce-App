@@ -1,4 +1,4 @@
-import { products } from './db/schema';
+
 import express from "express";
 import cors from "cors";
 import "dotenv/config";
