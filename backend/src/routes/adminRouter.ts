@@ -1,13 +1,6 @@
 import { Router } from "express";
 import { createAdminProduct, deleteAdminProduct, getImageKitAuth, listAdminProducts, requireAdmin, updateAdminProduct } from "../controller/adminController";
-// import {
-//   createAdminProduct,
-//   deleteAdminProduct,
-//   getImageKitAuth,
-//   listAdminProducts,
-//   requireAdmin,
-//   updateAdminProduct,
-// } from "../controllers/adminController";
+
 
 const router = Router();
 
